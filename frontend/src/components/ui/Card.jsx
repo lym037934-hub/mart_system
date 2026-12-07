@@ -1,0 +1,5 @@
+function Card({ children, className = '', ...props }) {
+  return <section className={`rounded-xl border border-gray-100 bg-white p-5 shadow-sm ${className}`} {...props}>{children}</section>
+}
+
+export default Card
